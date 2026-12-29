@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Sugar Splash Match-3 Puzzle Game",
   "scripts": {
-    "build": "echo 'Ready'"
+    "build": "mkdir -p www && cp -r * www/"
   },
   "dependencies": {
     "@capacitor/android": "^6.0.0",
