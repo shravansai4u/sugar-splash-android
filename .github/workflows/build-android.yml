@@ -1,4 +1,3 @@
-yaml
 name: Build Sugar Splash Android
 on:
   push:
@@ -31,7 +30,7 @@ jobs:
         run: |
           npm install
           npm run build
-          npx cap add android
+          if [ ! -d "android" ]; then
           npx cap sync android
 
       - name: Build Debug APK
