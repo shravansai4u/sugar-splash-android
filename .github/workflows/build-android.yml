@@ -1,6 +1,4 @@
-name: Build
-  Sugar Splash Android
-
+name: Build Sugar Splash Android
 on:
   push:
     branches:
