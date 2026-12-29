@@ -1,0 +1,13 @@
+{
+  "name": "sugar-splash",
+  "version": "1.0.0",
+  "description": "Sugar Splash Match-3 Puzzle Game",
+  "scripts": {
+    "build": "echo 'Ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
