@@ -26,10 +26,10 @@ jobs:
           distribution: 'temurin'
           java-version: 17
 
-      - name: Install
-          dependencies & add Android
+      - name: Install dependencies & add Android
         run: |
           npm install
+          npm run build
           npx cap add android
           npx cap sync android
 
